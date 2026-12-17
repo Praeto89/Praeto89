@@ -265,6 +265,7 @@ Erfahrung in der Einführung von EdTech-Lösungen und im erweiterten administrat
 
 
 
+
 <img src="./assets/canvas-bg.svg" alt="" width="100%">
 
 ## Aktivität
