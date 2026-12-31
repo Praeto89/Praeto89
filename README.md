@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./assets/header.svg" alt="Martin Stalder - Pädagogik × Godot × Game-Based Learning" width="100%">
+<img src="./assets/header.svg" alt="Martin Stalder: Pädagogik × KI × EdTech" width="100%">
 
 <a href="https://www.educandus.ch">
   <img src="https://img.shields.io/badge/Educandus-www.educandus.ch-2e7d32?style=flat&logo=wordpress&logoColor=white" alt="Educandus – www.educandus.ch">
@@ -17,40 +17,31 @@
 
 ```yaml
 name: Martin Stalder
-rolle: EdTech-Spezialist & Godot-Workshopleiter
+rolle: EdTech-Spezialist & Schulberater für KI
 schwerpunkte:
-  - Game-Based Learning mit der Godot Engine (Gameatelier)
+  - Beratung zu KI in Schule und Unterricht
   - Pädagogik, Didaktik & inklusive Bildung
-  - KI im Unterricht
   - EdTech-Einführung & -Administration
 marke: Educandus – Dienstleistungen für Lehrpersonen
-ansatz: Godot als kreatives Werkzeug zwischen Spiel, Logik und Lernen
+ansatz: KI als Werkzeug fürs Lernen, reflektiert und didaktisch begründet
 ```
 
 <img src="./assets/canvas-bg.svg" alt="" width="100%">
 
-## Gameatelier – Godot-Workshops
+## Schulberatung zu KI
 
 <div align="center">
-  <img src="https://img.shields.io/badge/Godot_Engine-Workshopleitung-478CBF?style=for-the-badge&logo=godot-engine&logoColor=white" alt="Godot Engine Workshopleitung">
+  <img src="https://img.shields.io/badge/KI_in_der_Schule-Beratung-478CBF?style=for-the-badge" alt="KI in der Schule: Beratung">
   <img src="https://img.shields.io/badge/Zielgruppe-Schulen_%26_Institutionen-302b63?style=for-the-badge" alt="Zielgruppe: Schulen & Institutionen">
 </div>
 
 <br>
 
-**Game-Based Learning für Schulen & Bildungsinstitutionen**
+**Beratung für Schulen & Bildungsinstitutionen**
 
-Im Gameatelier entwickeln Schülerinnen und Schüler eigene Spiele mit der Godot Engine — vom ersten spielerischen Einstieg bis zum eigenen Mini-Game. Alle Workshops sind didaktisch klar strukturiert, am Lehrplan 21 orientiert und funktionieren auch in inklusiven Settings. Der reflektierte Einsatz von KI beim Lernen ist Teil des Konzepts.
+Ich berate Schulen, Schulleitungen und Lehrpersonen zum Einsatz von KI in Schule und Unterricht. Im Zentrum steht der reflektierte Umgang mit KI beim Lernen und Lehren: didaktisch begründet, am Lehrplan 21 orientiert und auch für inklusive Settings geeignet.
 
-| Workshop | Zielgruppe | Fokus |
-|---|---|---|
-| **Godot Basics** | Zyklus 2/3 (ab 5. Klasse) | Erste Schritte in der Spielentwicklung — ohne Programmier-Vorkenntnisse |
-| **Game-Logik mit GDScript** | Sekundarstufe I (Zyklus 3) | Algorithmisches Denken, Variablen und Schleifen — spielerisch erarbeitet |
-| **Godot für Lehrpersonen** | Lehrpersonen & Schulteams | Games als didaktische Methode — Integration in den eigenen Unterricht |
-
-> **Workshop an Ihrer Schule oder Institution geplant?** [Anfrage über www.educandus.ch](https://www.educandus.ch) oder [LinkedIn](https://www.linkedin.com/in/martin-stalder-787239216/)
-
-**Flaggschiff-Projekt:** [SobeGameStudios](https://github.com/Praeto89/SobeGameStudios) — ein offenes Godot-4-Lernprojekt (2D-Platformer) mit deutschsprachiger Dokumentation, Aufgaben, Debugging-Übungen («Bugchase») und automatisierten Tests. So sieht ein Workshop-Projekt in der Praxis aus.
+> **Beratung für Ihre Schule oder Institution gewünscht?** [Anfrage über www.educandus.ch](https://www.educandus.ch) oder [LinkedIn](https://www.linkedin.com/in/martin-stalder-787239216/)
 
 <img src="./assets/canvas-bg.svg" alt="" width="100%">
 
@@ -98,187 +89,11 @@ Erfahrung in der Einführung von EdTech-Lösungen und im erweiterten administrat
 ## Repositories
 
 <!-- REPO-LIST:START -->
-- [Praeto89](https://github.com/Praeto89/Praeto89) - GitHub-Profil – EdTech, Godot-Workshops & Educandus _(updated 2026-12-30)_
+- [Praeto89](https://github.com/Praeto89/Praeto89) - GitHub Profil: EdTech, Schulberatung zu KI & Educandus _(updated 2026-12-30)_
 - [lp21games](https://github.com/Praeto89/lp21games) - Educational games for the LP21 curriculum _(updated 2026-07-07)_
-- [SobeGameStudios](https://github.com/Praeto89/SobeGameStudios) - Godot-Lernprojekt & Workshop-Material (Gameatelier) _(updated 2026-06-18)_
+- [SobeGameStudios](https://github.com/Praeto89/SobeGameStudios) - Lernprojekt in Godot 4 (2D Platformer) _(updated 2026-06-18)_
 - [wochenplaner](https://github.com/Praeto89/wochenplaner) - Wochenplaner für Schüler und Lehrpersonen.  _(updated 2026-01-26)_
 <!-- REPO-LIST:END -->
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 
 <img src="./assets/canvas-bg.svg" alt="" width="100%">
 
@@ -296,10 +111,10 @@ Erfahrung in der Einführung von EdTech-Lösungen und im erweiterten administrat
 
 <div align="center">
 
-**Godot-Workshop an Ihrer Schule? Interesse an einer EdTech-Zusammenarbeit?**
+**Beratung zu KI an Ihrer Schule? Interesse an einer EdTech-Zusammenarbeit?**
 
 <a href="https://www.educandus.ch">
-  <img src="https://img.shields.io/badge/Workshop_anfragen-www.educandus.ch-478CBF?style=for-the-badge&logo=godot-engine&logoColor=white" alt="Workshop anfragen – www.educandus.ch">
+  <img src="https://img.shields.io/badge/Beratung_anfragen-www.educandus.ch-478CBF?style=for-the-badge" alt="Beratung anfragen: www.educandus.ch">
 </a>
 &nbsp;
 <a href="https://www.linkedin.com/in/martin-stalder-787239216/">
@@ -311,5 +126,5 @@ Erfahrung in der Einführung von EdTech-Lösungen und im erweiterten administrat
 <img src="./assets/canvas-bg.svg" alt="" width="100%">
 
 <div align="center">
-  <sub>Mit Leidenschaft für Pädagogik, Godot und Game-Based Learning</sub>
+  <sub>Mit Leidenschaft für Pädagogik, KI und EdTech</sub>
 </div>

@@ -17,7 +17,7 @@ jobs:
 
     steps:
       - name: Checkout repository
-        uses: actions/checkout@v4
+        uses: actions/checkout@v5
 
       - name: Generate repo list section
         env:
@@ -40,12 +40,12 @@ jobs:
           from pathlib import Path
 
           readme = Path('README.md')
-          section = Path(sys.argv[1]).read_text()
+          section = Path(sys.argv[1]).read_text().strip()
           marker = sys.argv[2]
           pattern = rf"<!-- {marker}:START -->.*?<!-- {marker}:END -->"
           text = readme.read_text()
           if re.search(pattern, text, flags=re.S):
-            text = re.sub(pattern, section, text, flags=re.S)
+            text = re.sub(pattern, lambda _: section, text, flags=re.S)
           else:
             text = text.rstrip() + "\n\n" + section + "\n"
           readme.write_text(text)
